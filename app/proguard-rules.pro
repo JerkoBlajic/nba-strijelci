@@ -1,0 +1,1 @@
+-keep class org.unizd.rma.blajic.data.remote.dto.** { *; }
